@@ -1,5 +1,8 @@
 # EX-NO-7-Implement-DES-Encryption
-
+```
+NAME: SANTHOSH S
+REG.NO: 212224100052
+```
 ## Aim:
 
 To use the Data Encryption Standard (DES) algorithm for a practical application, such as securing sensitive data transmission in financial transactions.
@@ -44,9 +47,9 @@ int main()
 
 
 ## Output:
-<img width="1273" height="642" alt="image" src="https://github.com/user-attachments/assets/fc65d5a7-1484-49f9-881a-b8a6a6209fec" />
+<img width="412" height="102" alt="Screenshot 2026-05-18 091713" src="https://github.com/user-attachments/assets/099a5487-5ca2-4501-be52-cda471cccfb3" />
 
 
 ## Result:
-  The program is executed successfully
+  The program is executed successfully and the output is viewed
 
